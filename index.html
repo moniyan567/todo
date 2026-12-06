@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TODO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>✅ TODO</h1>
+  <div class="card">
+    <form id="add-form">
+      <input type="text" id="add-input" placeholder="やることを入力…" autocomplete="off" aria-label="新しいタスク" autofocus>
+      <button class="add" type="submit">追加</button>
+    </form>
+
+    <div class="toolbar">
+      <input type="search" id="search" placeholder="タスク名で絞り込み" aria-label="タスク名で絞り込み">
+      <div class="filters" id="filters">
+        <button type="button" data-filter="all" class="active">すべて</button>
+        <button type="button" data-filter="active">未完了</button>
+        <button type="button" data-filter="done">完了</button>
+      </div>
+    </div>
+
+    <ul id="list"></ul>
+    <footer><span id="count"></span></footer>
+  </div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
